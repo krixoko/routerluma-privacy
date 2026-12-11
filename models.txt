@@ -163,7 +163,7 @@ Mercusys|https://www.mercusys.com/en/support/||AC12G;MR30G;MR47BE;MR50G;MR70X;MR
 MikroTik|https://mikrotik.com/support||Chateau 5G;Chateau 5G R17 ax;Chateau LTE12;MikroTik hap ac2RBD52G-5HacD2HnD-TC (hAP ac²);PowerBox Pro;RB2011L;RB2011LS;RB2011UAS;RB2011UAS-2HnD;RB2011UiAS;RB2011UiAS-2HnD;RB2011iL;RB2011iLS;RB4011iGS+RM;RB493G;RB5009UG+S+IN;RB5009UPr+S+IN;RB750Gr2 (hEX);RB750Gr3;RB750P-PBr2 (PowerBox);RB750UP;RB750UPr2 (hEX PoE lite);RB750r2 (hEX lite);RB751G-2HnD;RB751U-2HnD;RB760iGS (hEX S);RB962UiGS-5HacT2HnT (hAP ac);RBD53iG-5HacD2HnD (hap ac³);RBLHG-2nD (LHG 2);RBSXTsq2nD (SXTsq Lite2);hAP ac²;hAP ac³;hAP ax²;hAP ax³;hEX PoE
 MoFi Network|||MOFI5500
 MobiPromo|||CM520-79F
-Motorola|https://www.motorolanetwork.com/||MG7550;MG7700;MG8702;MWR03 (C1);WR850G
+Motorola|https://en-us.support.motorola.com/||MG7550;MG7700;MG8702;MWR03 (C1);WR850G
 Movistar|https://www.movistar.es/soporte/||Smart WiFi;Smart WiFi 6
 Multilaser|||RE027
 NEC|||Aterm WF1200CR;Aterm WF1200HP;Aterm WF1200HP2;Aterm WG1200CR;Aterm WG1400HP;Aterm WG1800HP;Aterm WG1800HP2;Aterm WG2200HP;Aterm WG2600HP;Aterm WG2600HP2;Aterm WG2600HP3;Aterm WG600HP;Aterm WG800HP;Aterm WR8750N;Aterm WR9500N
@@ -268,7 +268,7 @@ Upvel|||UR-326N4G;UR-336UN;UR-337N4G
 VONETS|||VAR11N-300
 Verizon|https://www.verizon.com/support/routers/||CR1000A;CR1000B;Fios G1100;Fios G3100
 Virgin Media|https://www.virginmedia.com/help/broadband||Hub 3;Hub 4;Hub 5;Hub 5x
-Vodafone|https://www.vodafone.de/hilfe/geraete.html||EasyBox 804;EasyBox 805;EasyBox 904;GigaCube;GigaCube 5G;Power Hub;Station;Station CGA4233DE;Station TG3442DE;Station Wi-Fi 6;Ultra Hub
+Vodafone|https://www.vodafone.de/hilfe/||EasyBox 804;EasyBox 805;EasyBox 904;GigaCube;GigaCube 5G;Power Hub;Station;Station CGA4233DE;Station TG3442DE;Station Wi-Fi 6;Ultra Hub
 WAVLINK|||Quantum DAX;WL-WN530HG4;WL-WN531A3 (QUANTUM D4);WL-WN531A6 (QUANTUM D6);WL-WN531G3;WL-WN531G3-A2;WL-WN532N2;WL-WN533A8 (QUANTUM T8);WL-WN535K1;WL-WN536AX6;WL-WN551X3;WL-WN578A2;WL-WN586X3;WL-WNT100X3;WN531AX2
 Wallys|||DR344-NAS27;DR5018S
 WatchGuard|||Firebox M300;Firebox T10 (DS1AE3);Firebox T10-W (DS3AE3);Firebox T15 (MS1AE3);Firebox T15-W (MS1AE3W);Firebox T40 (FS4AE5);XTM330
