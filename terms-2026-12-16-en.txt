@@ -1,10 +1,10 @@
-Wi-Fi Router IP & Settings
+Router IP & Admin Settings
 
 Terms of use · Version of 16 December 2026
 
 com.alexoko.routerluma
 
-How to use Wi-Fi Router IP & Settings, protect your data and understand your rights if something goes wrong.
+How to use Router IP & Admin Settings, protect your data and understand your rights if something goes wrong.
 
 Router and network addresses
 
@@ -12,7 +12,7 @@ Manage only routers you are authorised to access. The app opens the router addre
 
 When these terms apply
 
-I am Alex Ovcinnikov, the developer of Wi-Fi Router IP & Settings. These terms cover your use of the app in relation to me. They apply only if validly agreed between us. Viewing this page or continuing to use the app does not by itself change any existing contract.
+I am Alex Ovcinnikov, the developer of Router IP & Admin Settings. These terms cover your use of the app in relation to me. They apply only if validly agreed between us. Viewing this page or continuing to use the app does not by itself change any existing contract.
 
 The version we agreed on applies. Individually agreed terms take precedence. You retain all mandatory rights under the law applicable to you.
 
