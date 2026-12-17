@@ -1,4 +1,4 @@
-WLAN-Router und IP-Adresse
+Router-Admin & Einstellungen
 
 Nutzungsbedingungen · Fassung vom 16. Dezember 2026
 
@@ -12,7 +12,7 @@ Verwalte nur Router, für die du berechtigt bist. Die App öffnet die Routeradre
 
 Wann diese Bedingungen gelten
 
-Ich bin Alex Ovcinnikov und entwickle die App „WLAN-Router und IP-Adresse“. Diese Bedingungen betreffen die Nutzung der App im Verhältnis zwischen dir und mir. Sie gelten nur, wenn wir sie wirksam vereinbart haben. Der Aufruf dieser Seite oder die weitere Nutzung der App allein ändert keinen bestehenden Vertrag.
+Ich bin Alex Ovcinnikov und entwickle die App „Router-Admin & Einstellungen“. Diese Bedingungen betreffen die Nutzung der App im Verhältnis zwischen dir und mir. Sie gelten nur, wenn wir sie wirksam vereinbart haben. Der Aufruf dieser Seite oder die weitere Nutzung der App allein ändert keinen bestehenden Vertrag.
 
 Maßgeblich ist die vereinbarte Fassung. Individuelle Absprachen haben Vorrang. Zwingende Rechte, die dir nach dem für dich geltenden Recht zustehen, bleiben erhalten.
 
